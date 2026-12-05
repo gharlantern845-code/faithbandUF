@@ -11,10 +11,10 @@
 </head>
 <body>
 
-  <!-- Navigation Bar -->
+
   <header class="navbar">
     <div class="nav-container">
-      <a href="#" class="brand">
+      <a href="#home" class="brand">
         <span class="brand-icon">
           <svg width="10" height="14" viewBox="0 0 10 14" fill="none" xmlns="http://www.w3.org/2000/svg">
             <path d="M5 1V13M1.5 4.5H8.5" stroke="#D8C8B4" stroke-width="1.2" stroke-linecap="round"/>
@@ -62,12 +62,12 @@
     <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
       <a href="#home" data-i18n="nav_home">Home</a>
       <a href="#collection" data-i18n="nav_shop">Shop</a>
-       <a href="about/about.html" data-i18n="nav_about">About & Locations</a>
+      <a href="about/about.html" data-i18n="nav_about">About & Locations</a>
       <a href="#contact" data-i18n="nav_contact">Contact</a>
     </nav>
   </header>
 
-  <!-- Hero Section -->
+
   <section id="home" class="hero">
     <div class="hero-container">
       <div class="hero-content">
@@ -106,7 +106,7 @@
     </div>
   </section>
 
-  <!-- Dark Value Propositions Bar -->
+  
   <section class="values-bar">
     <div class="values-container">
       <div class="value-item">
@@ -135,7 +135,7 @@
     </div>
   </section>
 
-  <!-- Collection Highlight Section -->
+
   <section id="collection" class="collection-section">
     <div class="collection-container">
       <p class="eyebrow center" data-i18n="col_eyebrow">OUR COLLECTION</p>
@@ -166,7 +166,7 @@
     </div>
   </section>
 
-  <!-- Our Story Split Section -->
+
   <section id="story" class="story-section">
     <div class="story-grid">
       <div class="story-left">
@@ -219,7 +219,6 @@
     </div>
   </section>
 
-  <!-- Contact & Footer Section -->
   <footer id="contact" class="footer-section">
     <div class="contact-container">
       <p class="eyebrow center gold-text">FAITH BAND UF</p>
@@ -247,12 +246,12 @@
       <div class="footer-links">
         <a href="#home" data-i18n="nav_home">Home</a>
         <a href="#collection" data-i18n="nav_shop">Shop</a>
-        <a href="about/index.html" data-i18n="nav_about">About & Locations</a>
+        <a href="about/about.html" data-i18n="nav_about">About & Locations</a>
         <a href="#contact" data-i18n="nav_contact">Contact</a>
       </div>
     </div>
 
-    <!-- Legal Compliance Links & Company Details -->
+  
     <div class="footer-legal-bar">
       <div class="legal-links-group">
         <button class="legal-link-btn" data-legal-tab="terms" data-i18n="legal_terms_link">Terms & Conditions</button>
@@ -272,9 +271,7 @@
     </div>
   </footer>
 
-  <!-- =========================================
-       CHARITY / MISSION POP-UP MODAL
-       ========================================= -->
+
   <div id="charityModal" class="modal-overlay">
     <div class="modal-box charity-modal-box">
       <button id="closeCharityModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -301,9 +298,7 @@
     </div>
   </div>
 
-  <!-- =========================================
-       BRACELETS COLLECTION POP-UP MODAL
-       ========================================= -->
+
   <div id="collectionModal" class="modal-overlay">
     <div class="modal-box collection-modal-box">
       <button id="closeCollectionModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -369,9 +364,7 @@
     </div>
   </div>
 
-  <!-- =========================================
-       CONTACT POP-UP MODAL (WITH FORMSPREE)
-       ========================================= -->
+
   <div id="contactModal" class="modal-overlay">
     <div class="modal-box contact-modal-box">
       <button id="closeContactModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -420,9 +413,7 @@
     </div>
   </div>
 
-  <!-- =========================================
-       LEGAL POLICIES POP-UP MODAL (TERMS, RETURNS, GDPR)
-       ========================================= -->
+
   <div id="legalModal" class="modal-overlay">
     <div class="modal-box legal-modal-box">
       <button id="closeLegalModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -454,16 +445,13 @@
 
         <div id="tab-privacy" class="legal-pane">
           <h4 data-i18n="privacy_h">Privacy Policy & GDPR</h4>
-          <p data-i18n="privacy_p1">Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your email, address, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.</p>
+          <p data-i18n="privacy_p1">Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your full name, email, street address, postal code & city, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.</p>
           <p data-i18n="privacy_p2">We do not sell personal data to third parties for marketing. Browser localStorage is also used to remember your selected language and cookie notice choice. Contact Faithbanduf@outlook.com if you have questions about your data.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- =========================================
-       SHOPPING CART POP-UP MODAL (WITH FORMSPREE + SWISH INFO)
-       ========================================= -->
   <div id="cartModal" class="modal-overlay">
     <div class="modal-box cart-modal-box">
       <button id="closeCartModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -484,13 +472,23 @@
           <p class="checkout-step-title" data-i18n="checkout_step1">1. Delivery &amp; Contact Details</p>
 
           <label class="checkout-field">
+            <span data-i18n="checkout_name_label">Full Name</span>
+            <input type="text" id="checkoutName" placeholder="First and last name" autocomplete="name" />
+          </label>
+
+          <label class="checkout-field">
             <span data-i18n="checkout_email_label">Email</span>
             <input type="email" id="checkoutEmail" placeholder="you@example.com" autocomplete="email" />
           </label>
 
           <label class="checkout-field">
-            <span data-i18n="checkout_address_label">Address</span>
-            <input type="text" id="checkoutAddress" placeholder="Street, postal code, city" autocomplete="street-address" />
+            <span data-i18n="checkout_address_label">Street Address</span>
+            <input type="text" id="checkoutAddress" placeholder="Street and house number" autocomplete="street-address" />
+          </label>
+
+          <label class="checkout-field">
+            <span data-i18n="checkout_postal_label">Postal Code &amp; City</span>
+            <input type="text" id="checkoutPostal" placeholder="123 45 City" autocomplete="postal-code" />
           </label>
 
           <label class="checkout-field">
@@ -540,9 +538,7 @@
     </div>
   </div>
 
-  <!-- =========================================
-       SUBMITTED / SWISH QR / MADE A MISTAKE MODAL
-       ========================================= -->
+ 
   <div id="mistakeModal" class="modal-overlay">
     <div class="modal-box mistake-modal-box">
       <button id="closeMistakeModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -558,7 +554,7 @@
         </p>
 
         <div class="swish-qr-box">
-          <img src="img/bild (1).png" alt="Betala med Swish QR-kod 123-717 69 02" class="swish-qr-img" />
+          <img src="bild%20%281%29.png" alt="Betala med Swish QR-kod 123-717 69 02" class="swish-qr-img" />
           <div class="swish-number-row">
             <span class="mistake-email-label" data-i18n="swish_number_label">Swish Number:</span>
             <strong class="swish-number-value">123-717 69 02</strong>
@@ -591,9 +587,7 @@
     </div>
   </div>
 
-  <!-- =========================================
-       COOKIE / STORAGE CONSENT BANNER
-       ========================================= -->
+
   <div id="cookieBanner" class="cookie-banner">
     <p data-i18n="cookie_text">
       We use essential browser storage (localStorage) to remember your language preference, checkout fields, and notice choice.
