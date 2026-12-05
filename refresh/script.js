@@ -96,7 +96,7 @@ const translations = {
     returns_p1: "Under the Swedish Distance Contracts Act (Distansavtalslagen), consumers generally have 14 days from receiving goods bought at a distance to cancel without giving a reason, subject to statutory exceptions.",
     returns_p2: "To cancel or ask about a return, email Faithbanduf@outlook.com with your order details. Returned items should be unused and in original condition; statutory rules apply for return shipping and defective items.",
     privacy_h: "Privacy Policy & GDPR",
-    privacy_p1: "Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your email, address, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.",
+    privacy_p1: "Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your full name, email, street address, postal code & city, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.",
     privacy_p2: "We do not sell personal data to third parties for marketing. Browser localStorage is also used to remember your selected language and cookie notice choice. Contact Faithbanduf@outlook.com if you have questions about your data.",
     cart_eyebrow: "YOUR BAG",
     cart_title: "Shopping Cart",
@@ -105,11 +105,13 @@ const translations = {
     cart_total_label: "Total:",
     cart_browse_btn: "View Collection",
     checkout_step1: "1. Delivery & Contact Details",
+    checkout_name_label: "Full Name",
     checkout_email_label: "Email",
-    checkout_address_label: "Address",
+    checkout_address_label: "Street Address",
+    checkout_postal_label: "Postal Code & City",
     checkout_phone_label: "Phone Number",
     checkout_continue_btn: "Continue to Payment Option",
-    checkout_missing_fields: "Please enter a valid email, address, and phone number before choosing a payment option.",
+    checkout_missing_fields: "Please enter your full name, valid email, street address, postal code & city, and phone number before choosing a payment option.",
     checkout_step2: "2. Preferred Payment Method",
     pay_swish: "Swish \u2022 123-717 69 02 (QR shown after submitting)",
     pay_in_person: "In-Person / Event Payment",
@@ -221,7 +223,7 @@ const translations = {
     returns_p1: "Enligt lagen om distansavtal och avtal utanför affärslokaler har konsumenter i regel 14 dagars ångerrätt från mottagandet vid distansköp, med undantag enligt lag.",
     returns_p2: "Mejla Faithbanduf@outlook.com med dina orderuppgifter för att ångra eller fråga om retur. Varan ska vara oanvänd och i originalskick; lagstadgade regler gäller för returfrakt och felaktiga varor.",
     privacy_h: "Integritetspolicy & GDPR",
-    privacy_p1: "Faith Band UF behandlar personuppgifter enligt EU:s dataskyddsförordning (GDPR). Din e-post, adress och ditt telefonnummer sparas lokalt i din webbläsare (localStorage) för smidighet och skickas via Formspree till Faithbanduf@outlook.com enbart för att hantera din förfrågan.",
+    privacy_p1: "Faith Band UF behandlar personuppgifter enligt EU:s dataskyddsförordning (GDPR). Ditt fullständiga namn, din e-post, gatuadress, postnummer & ort samt ditt telefonnummer sparas lokalt i din webbläsare (localStorage) för smidighet och skickas via Formspree till Faithbanduf@outlook.com enbart för att hantera din förfrågan.",
     privacy_p2: "Vi säljer inte personuppgifter till tredje part för marknadsföring. Lokal lagring i webbläsaren används även för att spara valt språk och besked om lagring. Kontakta Faithbanduf@outlook.com vid frågor om dina uppgifter.",
     cart_eyebrow: "DIN VARUKORG",
     cart_title: "Varukorg",
@@ -230,11 +232,13 @@ const translations = {
     cart_total_label: "Totalt:",
     cart_browse_btn: "Visa Kollektionen",
     checkout_step1: "1. Leverans- & Kontaktuppgifter",
+    checkout_name_label: "För- och Efternamn",
     checkout_email_label: "E-post",
-    checkout_address_label: "Adress",
+    checkout_address_label: "Gatuadress",
+    checkout_postal_label: "Postnummer & Ort",
     checkout_phone_label: "Telefonnummer",
     checkout_continue_btn: "Fortsätt till Betalningsalternativ",
-    checkout_missing_fields: "Fyll i giltig e-post, adress och telefonnummer innan du väljer betalningsalternativ.",
+    checkout_missing_fields: "Fyll i för- och efternamn, giltig e-post, gatuadress, postnummer & ort samt telefonnummer innan du väljer betalningsalternativ.",
     checkout_step2: "2. Önskat Betalningsalternativ",
     pay_swish: "Swish \u2022 123-717 69 02 (QR visas efter skickad förfrågan)",
     pay_in_person: "Betalning På Plats / Event",
@@ -346,7 +350,7 @@ const translations = {
     returns_p1: "Según la normativa sueca de contratos a distancia, los consumidores suelen contar con 14 días desde la recepción para cancelar sin dar motivo, salvo excepciones legales.",
     returns_p2: "Escribe a Faithbanduf@outlook.com con los datos de tu pedido para cancelar o consultar devoluciones. Los artículos deben estar sin usar y en su estado original; aplican las normas legales sobre envío de devolución y defectos.",
     privacy_h: "Política de Privacidad y RGPD",
-    privacy_p1: "Faith Band UF trata los datos personales conforme al RGPD de la UE. Tu correo, dirección y teléfono se guardan localmente en tu navegador (localStorage) por comodidad y se envían mediante Formspree a Faithbanduf@outlook.com únicamente para gestionar tu pedido o consulta.",
+    privacy_p1: "Faith Band UF trata los datos personales conforme al RGPD de la UE. Tu nombre completo, correo, dirección, código postal y ciudad, y teléfono se guardan localmente en tu navegador (localStorage) por comodidad y se envían mediante Formspree a Faithbanduf@outlook.com únicamente para gestionar tu pedido o consulta.",
     privacy_p2: "No vendemos datos personales a terceros para marketing. El almacenamiento local del navegador también recuerda tu idioma y aviso de almacenamiento. Contacta a Faithbanduf@outlook.com ante dudas sobre tus datos.",
     cart_eyebrow: "TU BOLSA",
     cart_title: "Carrito de Compras",
@@ -355,11 +359,13 @@ const translations = {
     cart_total_label: "Total:",
     cart_browse_btn: "Ver Colección",
     checkout_step1: "1. Datos de Entrega y Contacto",
+    checkout_name_label: "Nombre Completo",
     checkout_email_label: "Correo",
     checkout_address_label: "Dirección",
+    checkout_postal_label: "Código Postal y Ciudad",
     checkout_phone_label: "Teléfono",
     checkout_continue_btn: "Continuar a Opción de Pago",
-    checkout_missing_fields: "Escribe un correo válido, dirección y número de teléfono antes de elegir una opción de pago.",
+    checkout_missing_fields: "Escribe tu nombre completo, correo válido, dirección, código postal y ciudad, y teléfono antes de elegir una opción de pago.",
     checkout_step2: "2. Opción de Pago Preferida",
     pay_swish: "Swish \u2022 123-717 69 02 (QR mostrado tras enviar)",
     pay_in_person: "Pago En Persona / Evento",
@@ -471,8 +477,8 @@ const translations = {
     returns_p1: "Согласно шведскому закону о дистанционной торговле, у покупателей обычно есть 14 дней с момента получения товара для отказа от покупки без объяснения причин, за исключением предусмотренных законом случаев.",
     returns_p2: "Напишите на Faithbanduf@outlook.com с данными заказа для отмены или возврата. Товар должен быть неиспользованным и в исходном виде; действуют законные правила об оплате обратной доставки и браке.",
     privacy_h: "Политика конфиденциальности и GDPR",
-    privacy_p1: "Faith Band UF обрабатывает персональные данные в соответствии с GDPR ЕС. Ваши email, адрес и телефон сохраняются локально в браузере (localStorage) для удобства и отправляются через Formspree на Faithbanduf@outlook.com исключительно для обработки заказа или обращения.",
-    privacy_p2: "Мы не продаём персональные данные третьим лицам для marketing. Локальное хранилище браузера также сохраняет выбранный язык и отметку уведомления. По вопросам о данных пишите на Faithbanduf@outlook.com.",
+    privacy_p1: "Faith Band UF обрабатывает персональные данные в соответствии с GDPR ЕС. Ваши имя и фамилия, email, улица, почтовый индекс и город, а также телефон сохраняются локально в браузере (localStorage) для удобства и отправляются через Formspree на Faithbanduf@outlook.com исключительно для обработки заказа или обращения.",
+    privacy_p2: "Мы не продаём персональные данные третьим лицам для маркетинга. Локальное хранилище браузера также сохраняет выбранный язык и отметку уведомления. По вопросам о данных пишите на Faithbanduf@outlook.com.",
     cart_eyebrow: "ВАША КОРЗИНА",
     cart_title: "Корзина",
     cart_empty: "Ваша корзина пока пуста.",
@@ -480,11 +486,13 @@ const translations = {
     cart_total_label: "Итого:",
     cart_browse_btn: "Смотреть Коллекцию",
     checkout_step1: "1. Доставка и Контакты",
+    checkout_name_label: "Имя и Фамилия",
     checkout_email_label: "Эл. почта",
-    checkout_address_label: "Адрес",
+    checkout_address_label: "Улица и дом",
+    checkout_postal_label: "Почтовый индекс и город",
     checkout_phone_label: "Телефон",
     checkout_continue_btn: "Перейти к Варианту Оплаты",
-    checkout_missing_fields: "Введите корректный email, адрес и номер телефона перед выбором варианта оплаты.",
+    checkout_missing_fields: "Введите имя и фамилию, корректный email, улицу, почтовый индекс и город, а также телефон перед выбором варианта оплаты.",
     checkout_step2: "2. Предпочтительный Вариант Оплаты",
     pay_swish: "Swish \u2022 123-717 69 02 (QR после отправки запроса)",
     pay_in_person: "Оплата Лично / На Мероприятии",
@@ -683,8 +691,10 @@ const cartTotalPrice = document.getElementById('cartTotalPrice');
 const cartBadges = document.querySelectorAll('.cart-badge');
 
 const cartCheckoutForm = document.getElementById('cartCheckoutForm');
+const checkoutName = document.getElementById('checkoutName');
 const checkoutEmail = document.getElementById('checkoutEmail');
 const checkoutAddress = document.getElementById('checkoutAddress');
+const checkoutPostal = document.getElementById('checkoutPostal');
 const checkoutPhone = document.getElementById('checkoutPhone');
 const unlockPaymentBtn = document.getElementById('unlockPaymentBtn');
 const checkoutValidationMsg = document.getElementById('checkoutValidationMsg');
@@ -706,11 +716,17 @@ const contactModalEl = document.getElementById('contactModal');
 let cartItems = [];
 let paymentUnlocked = false;
 
+if (checkoutName && localStorage.getItem('faithband_name')) {
+  checkoutName.value = localStorage.getItem('faithband_name');
+}
 if (checkoutEmail && localStorage.getItem('faithband_email')) {
   checkoutEmail.value = localStorage.getItem('faithband_email');
 }
 if (checkoutAddress && localStorage.getItem('faithband_address')) {
   checkoutAddress.value = localStorage.getItem('faithband_address');
+}
+if (checkoutPostal && localStorage.getItem('faithband_postal')) {
+  checkoutPostal.value = localStorage.getItem('faithband_postal');
 }
 if (checkoutPhone && localStorage.getItem('faithband_phone')) {
   checkoutPhone.value = localStorage.getItem('faithband_phone');
@@ -826,7 +842,7 @@ function renderCart() {
   syncCheckoutVisibility();
 }
 
-[checkoutEmail, checkoutAddress, checkoutPhone].forEach(inputEl => {
+[checkoutName, checkoutEmail, checkoutAddress, checkoutPostal, checkoutPhone].forEach(inputEl => {
   if (!inputEl) return;
   inputEl.addEventListener('input', () => {
     if (checkoutValidationMsg) checkoutValidationMsg.textContent = '';
@@ -839,11 +855,13 @@ if (unlockPaymentBtn) {
   unlockPaymentBtn.addEventListener('click', () => {
     const lang = getCurrentLang();
     const dict = translations[lang] || translations.en;
+    const fullName = checkoutName ? checkoutName.value.trim() : '';
     const email = checkoutEmail ? checkoutEmail.value.trim() : '';
     const addr = checkoutAddress ? checkoutAddress.value.trim() : '';
+    const postal = checkoutPostal ? checkoutPostal.value.trim() : '';
     const phone = checkoutPhone ? checkoutPhone.value.trim() : '';
 
-    if (!isValidEmail(email) || !addr || !phone) {
+    if (!fullName || !isValidEmail(email) || !addr || !postal || !phone) {
       paymentUnlocked = false;
       if (checkoutValidationMsg) {
         checkoutValidationMsg.textContent = dict.checkout_missing_fields;
@@ -852,8 +870,10 @@ if (unlockPaymentBtn) {
       return;
     }
 
+    localStorage.setItem('faithband_name', fullName);
     localStorage.setItem('faithband_email', email);
     localStorage.setItem('faithband_address', addr);
+    localStorage.setItem('faithband_postal', postal);
     localStorage.setItem('faithband_phone', phone);
     if (checkoutValidationMsg) checkoutValidationMsg.textContent = '';
 
@@ -866,11 +886,13 @@ if (sendOrderBtn) {
   sendOrderBtn.addEventListener('click', async () => {
     const lang = getCurrentLang();
     const dict = translations[lang] || translations.en;
+    const fullName = checkoutName ? checkoutName.value.trim() : '';
     const email = checkoutEmail ? checkoutEmail.value.trim() : '';
     const addr = checkoutAddress ? checkoutAddress.value.trim() : '';
+    const postal = checkoutPostal ? checkoutPostal.value.trim() : '';
     const phone = checkoutPhone ? checkoutPhone.value.trim() : '';
 
-    if (!isValidEmail(email) || !addr || !phone || cartItems.length === 0) {
+    if (!fullName || !isValidEmail(email) || !addr || !postal || !phone || cartItems.length === 0) {
       resetPaymentStep();
       if (checkoutValidationMsg) {
         checkoutValidationMsg.textContent = dict.checkout_missing_fields;
@@ -899,8 +921,10 @@ if (sendOrderBtn) {
       `Preferred Payment Option: ${paymentMethod}`,
       "",
       "Customer Details:",
+      `Name: ${fullName}`,
       `Email: ${email}`,
-      `Address: ${addr}`,
+      `Street Address: ${addr}`,
+      `Postal Code & City: ${postal}`,
       `Phone: ${phone}`
     ].join("\n");
 
@@ -910,9 +934,11 @@ if (sendOrderBtn) {
 
     try {
       const formData = new FormData();
-      formData.append('_subject', `Faith Band UF Order Request (${totalKr} kr)`);
+      formData.append('_subject', `Faith Band UF Order Request - ${fullName} (${totalKr} kr)`);
+      formData.append('name', fullName);
       formData.append('email', email);
       formData.append('address', addr);
+      formData.append('postal_code', postal);
       formData.append('phone', phone);
       formData.append('payment_method', paymentMethod);
       formData.append('shipping', `${SHIPPING_FEE} kr`);
