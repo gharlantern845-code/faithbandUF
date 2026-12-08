@@ -1074,6 +1074,20 @@ img {
   margin-top: 10px;
 }
 
+.rosary-boxes-grid.two-bracelets-grid {
+  grid-template-columns: repeat(2, minmax(220px, 310px));
+  justify-content: center;
+  align-items: stretch;
+}
+
+.rosary-boxes-grid.two-bracelets-grid .rosary-box {
+  height: 100%;
+}
+
+.rosary-boxes-grid.two-bracelets-grid .add-to-cart-btn {
+  margin-top: auto;
+}
+
 .rosary-box {
   background-color: var(--bg-warm);
   border: 1px solid var(--border-light);
@@ -1473,6 +1487,11 @@ img {
 
   .rosary-boxes-grid {
     grid-template-columns: 1fr;
+  }
+
+  .rosary-boxes-grid.two-bracelets-grid {
+    grid-template-columns: minmax(220px, 340px);
+    justify-content: center;
   }
 }
 
