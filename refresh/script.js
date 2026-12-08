@@ -1,6 +1,3 @@
-// =========================================
-// 1. MULTI-LANGUAGE DICTIONARY (EN, SV, ES, RU)
-// =========================================
 const translations = {
   en: {
     nav_home: "Home",
@@ -48,7 +45,7 @@ const translations = {
     bracelet_2_name: "Hope & Grace Band",
     add_to_cart: "Add to Cart",
     cart_remove: "Remove",
-    coming_soon: "Coming Soon",
+    basic_bracelet: "Basic Bracelet",
     contact_eyebrow: "GET IN TOUCH",
     contact_instruction: "We would love to hear from you. Reach out to us using the details below or send a message directly:",
     contact_email_label: "Email:",
@@ -175,7 +172,7 @@ const translations = {
     bracelet_2_name: "Hopp & Nåd Armband",
     add_to_cart: "Lägg i Varukorg",
     cart_remove: "Ta bort",
-    coming_soon: "Kommer Snart",
+    basic_bracelet: "Basarmband",
     contact_eyebrow: "KONTAKTA OSS",
     contact_instruction: "Vi hör gärna från dig. Kontakta oss via uppgifterna nedan eller skicka ett meddelande direkt:",
     contact_email_label: "E-post:",
@@ -302,7 +299,7 @@ const translations = {
     bracelet_2_name: "Pulsera Esperanza y Gracia",
     add_to_cart: "Añadir al Carrito",
     cart_remove: "Quitar",
-    coming_soon: "Próximamente",
+    basic_bracelet: "Pulsera Básica",
     contact_eyebrow: "PONTE EN CONTACTO",
     contact_instruction: "Nos encantaría saber de ti. Comunícate con nosotros usando los detalles a continuación o envía un mensaje directamente:",
     contact_email_label: "Correo:",
@@ -429,7 +426,7 @@ const translations = {
     bracelet_2_name: "Браслет Надежда и Благодать",
     add_to_cart: "В Корзину",
     cart_remove: "Удалить",
-    coming_soon: "Скоро В Продаже",
+    basic_bracelet: "Базовый Браслет",
     contact_eyebrow: "СВЯЗАТЬСЯ С НАМИ",
     contact_instruction: "Мы будем рады ответить на ваши вопросы. Свяжитесь с нами по контактам ниже или отправьте сообщение напрямую:",
     contact_email_label: "Эл. почта:",
@@ -512,9 +509,6 @@ const translations = {
   }
 };
 
-// =========================================
-// 2. LANGUAGE SWITCHER LOGIC (WITH PERSISTENCE)
-// =========================================
 const langButtons = document.querySelectorAll('.lang-btn');
 
 function setLanguage(lang) {
@@ -547,9 +541,6 @@ langButtons.forEach(btn => {
 const savedLang = localStorage.getItem('faithband_lang') || 'en';
 setLanguage(savedLang);
 
-// =========================================
-// 2B. MOBILE MENU TOGGLE
-// =========================================
 const mobileMenuBtn = document.getElementById('mobileMenuBtn');
 const mobileNav = document.getElementById('mobileNav');
 
@@ -577,9 +568,6 @@ if (mobileMenuBtn && mobileNav) {
   });
 }
 
-// =========================================
-// 3. MODAL POP-UP LOGIC
-// =========================================
 function setupModal(modalId, openBtnIds, closeBtnId) {
   const modal = document.getElementById(modalId);
   const closeBtn = document.getElementById(closeBtnId);
@@ -614,9 +602,6 @@ setupModal('contactModal', ['openContactModal'], 'closeContactModal');
 setupModal('collectionModal', ['openCollectionModal', 'openCollectionModalHero'], 'closeCollectionModal');
 setupModal('charityModal', ['openCharityModal'], 'closeCharityModal');
 
-// =========================================
-// 4. LEGAL MODAL TABS & COOKIE BANNER LOGIC
-// =========================================
 const legalModal = document.getElementById('legalModal');
 const closeLegalModal = document.getElementById('closeLegalModal');
 const legalTabs = document.querySelectorAll('.legal-tab');
@@ -674,9 +659,6 @@ if (cookieBanner) {
   }
 }
 
-// =========================================
-// 5. SHOPPING CART, FORMSPREE & SWISH MODAL FLOW
-// =========================================
 const FORMSPREE_ENDPOINT = "https://formspree.io/f/mdegqopz";
 const STORE_EMAIL = "Faithbanduf@outlook.com";
 const SWISH_NUMBER = "123-717 69 02";
@@ -1052,7 +1034,7 @@ document.querySelectorAll('.add-to-cart-btn').forEach(btn => {
   btn.addEventListener('click', () => {
     const id = btn.getAttribute('data-id');
     const nameKey = btn.getAttribute('data-name-key');
-    const price = Number(btn.getAttribute('data-price')) || 129;
+    const price = Number(btn.getAttribute('data-price')) || 139;
 
     const existing = cartItems.find(item => item.id === id);
     if (existing) {
