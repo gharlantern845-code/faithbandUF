@@ -1,374 +1,58 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About Us & Locations | Faith Band UF</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../style.css" />
-</head>
-<body>
-
-  <header class="navbar">
-    <div class="nav-container">
-      <a href="../index.html" class="brand">
-        <span class="brand-icon">
-          <svg width="10" height="14" viewBox="0 0 10 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M5 1V13M1.5 4.5H8.5" stroke="#D8C8B4" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span class="brand-name">Faith Band <span class="brand-uf">UF</span></span>
-      </a>
-
-      <nav class="nav-links">
-        <a href="../index.html" data-i18n="nav_home">Home</a>
-        <a href="../index.html#collection" data-i18n="nav_shop">Shop</a>
-        <a href="#about" data-i18n="nav_about">About & Locations</a>
-        <a href="../index.html#contact" data-i18n="nav_contact">Contact</a>
-      </nav>
-
-      <div class="nav-right">
-        <div class="lang-switcher" aria-label="Language Selector">
-          <button class="lang-btn active" data-lang="en">EN</button>
-          <span class="lang-sep">/</span>
-          <button class="lang-btn" data-lang="sv">SV</button>
-          <span class="lang-sep">/</span>
-          <button class="lang-btn" data-lang="es">ES</button>
-          <span class="lang-sep">/</span>
-          <button class="lang-btn" data-lang="ru">RU</button>
-        </div>
-
-        <button class="cart-btn" aria-label="Shopping Cart">
-          <svg class="cart-icon" width="14" height="14" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M2.5 5.5H13.5L12.7 13.5H3.3L2.5 5.5Z" fill="#2A241E"/>
-            <path d="M5.5 5.5V4C5.5 2.61929 6.61929 1.5 8 1.5C9.38071 1.5 10.5 2.61929 10.5 4V5.5" stroke="#2A241E" stroke-width="1.4" stroke-linecap="round"/>
-          </svg>
-          <span class="cart-label" data-i18n="nav_cart">Cart</span>
-          <span class="cart-badge">0</span>
-        </button>
-
-        <button id="mobileMenuBtn" class="menu-toggle" type="button" aria-label="Toggle Menu" aria-expanded="false" aria-controls="mobileNav">
-          <span></span>
-          <span></span>
-          <span></span>
-        </button>
-      </div>
-    </div>
-
-    <nav id="mobileNav" class="mobile-nav" aria-label="Mobile Navigation">
-      <a href="../index.html" data-i18n="nav_home">Home</a>
-      <a href="../index.html#collection" data-i18n="nav_shop">Shop</a>
-      <a href="about.html" class="active-nav" data-i18n="nav_about">About & Locations</a>
-      <a href="../index.html#contact" data-i18n="nav_contact">Contact</a>
-    </nav>
-  </header>
-
-  <section class="subpage-hero">
-    <div class="subpage-hero-container">
-      <p class="eyebrow center" data-i18n="about_eyebrow">WHO WE ARE</p>
-      <h1 class="subpage-title" data-i18n="about_title">About Faith Band UF</h1>
-      <p class="subpage-subtitle" data-i18n="about_subtitle">
-        A student enterprise (Ung Företagsamhet) in Sweden creating Christian bracelets as a daily reminder of faith, hope, and love.
-      </p>
-    </div>
-  </section>
-
-  <section class="about-mission-section">
-    <div class="about-mission-grid">
-      <div class="mission-card">
-        <span class="value-num">01</span>
-        <h3 data-i18n="mission_1_title">Our Vision</h3>
-        <p data-i18n="mission_1_desc">
-          We started Faith Band UF with a simple idea: faith is something you can carry into everyday life. Wearing a cross bracelet can serve as a personal reminder of your values.
-        </p>
-      </div>
-
-      <div class="mission-card">
-        <span class="value-num">02</span>
-        <h3 data-i18n="mission_2_title">Community &amp; Values</h3>
-        <p data-i18n="mission_2_desc">
-          We aim to run our UF enterprise with honesty, care, and respect for our customers and local community.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="locations-section">
-    <div class="locations-container">
-      <p class="eyebrow center gold-text" data-i18n="loc_eyebrow">MEET US IN PERSON</p>
-      <h2 class="locations-title" data-i18n="loc_title">Where We Are Going To Be</h2>
-      <p class="locations-subtitle" data-i18n="loc_subtitle">
-        Visit us in person, meet our team, and ask questions on these upcoming December dates.
-      </p>
-
-      <div class="locations-grid">
-        <div class="location-card">
-          <div class="location-badge" data-i18n="loc_date_1">SATURDAY, DECEMBER 12</div>
-          <h3 class="location-name" data-i18n="loc_1_title">Exhibitor Booth / Event</h3>
-          <p class="location-place" data-i18n="loc_place_tba">Location to be announced soon</p>
-          <p class="location-desc" data-i18n="loc_1_desc">
-            Stop by on Saturday, December 12 to view our collection and ask questions in person.
-          </p>
-        </div>
-
-        <div class="location-card">
-          <div class="location-badge" data-i18n="loc_date_2">SUNDAY, DECEMBER 13</div>
-          <h3 class="location-name" data-i18n="loc_2_title">Exhibitor Booth / Event</h3>
-          <p class="location-place" data-i18n="loc_place_tba">Location to be announced soon</p>
-          <p class="location-desc" data-i18n="loc_2_desc">
-            Visit us on Sunday, December 13 to see our bracelets and meet the team in person.
-          </p>
-        </div>
-
-        <div class="location-card">
-          <div class="location-badge" data-i18n="loc_date_3">SATURDAY, DECEMBER 19</div>
-          <h3 class="location-name" data-i18n="loc_3_title">Exhibitor Booth / Event</h3>
-          <p class="location-place" data-i18n="loc_place_tba">Location to be announced soon</p>
-          <p class="location-desc" data-i18n="loc_3_desc">
-            Meet us on Saturday, December 19 for a personal look at our collection and UF project.
-          </p>
-        </div>
-
-        <div class="location-card">
-          <div class="location-badge" data-i18n="loc_date_4">SUNDAY, DECEMBER 20</div>
-          <h3 class="location-name" data-i18n="loc_4_title">Exhibitor Booth / Event</h3>
-          <p class="location-place" data-i18n="loc_place_tba">Location to be announced soon</p>
-          <p class="location-desc" data-i18n="loc_4_desc">
-            Stop by on Sunday, December 20 before the holidays to find meaningful gifts in person.
-          </p>
-        </div>
-      </div>
-
-      <div class="back-home-wrapper">
-        <a href="../index.html" class="btn-primary btn-wide">
-          &larr; &nbsp;<span data-i18n="back_home">Back to Home</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <footer class="footer-section" style="padding-top: 60px;">
-    <div class="footer-bottom" style="margin-top: 0;">
-      <div class="footer-brand-group">
-        <span class="footer-cross">
-          <svg width="8" height="12" viewBox="0 0 8 12" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <path d="M4 1V11M1 3.5H7" stroke="#A58044" stroke-width="1.2" stroke-linecap="round"/>
-          </svg>
-        </span>
-        <span class="footer-logo-text">Faith Band <span class="brand-uf">UF</span></span>
-      </div>
-
-      <div class="footer-links">
-        <a href="../index.html" data-i18n="nav_home">Home</a>
-        <a href="../index.html#collection" data-i18n="nav_shop">Shop</a>
-        <a href="about.html" data-i18n="nav_about">About & Locations</a>
-        <a href="../index.html#contact" data-i18n="nav_contact">Contact</a>
-      </div>
-    </div>
-
-    <div class="footer-legal-bar">
-      <div class="legal-links-group">
-        <button class="legal-link-btn" data-legal-tab="terms" data-i18n="legal_terms_link">Terms & Conditions</button>
-        <span>&bull;</span>
-        <button class="legal-link-btn" data-legal-tab="returns" data-i18n="legal_returns_link">14-Day Return Policy</button>
-        <span>&bull;</span>
-        <button class="legal-link-btn" data-legal-tab="privacy" data-i18n="legal_privacy_link">Privacy & GDPR</button>
-      </div>
-      <p class="company-legal-id" data-i18n="legal_company_info">
-        Faith Band UF &bull; Student Enterprise (Ung Företagsamhet), Sweden &bull; Email: Faithbanduf@outlook.com
-      </p>
-    </div>
-
-    <div class="footer-sub-bottom">
-      <span class="footer-sub-text" data-i18n="footer_tagline">Faith &bull; Hope &bull; Love</span>
-      <span class="footer-copy">&copy; 2026 Faith Band UF</span>
-    </div>
-  </footer>
-
-  <div id="legalModal" class="modal-overlay">
-    <div class="modal-box legal-modal-box">
-      <button id="closeLegalModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
-
-      <div class="modal-header">
-        <span class="eyebrow gold-text" data-i18n="legal_modal_eyebrow">CUSTOMER INFORMATION</span>
-        <h3 data-i18n="legal_modal_title">Store Policies & Legal Info</h3>
-      </div>
-
-      <div class="legal-tabs">
-        <button class="legal-tab active" data-tab="terms" data-i18n="legal_terms_link">Terms & Conditions</button>
-        <button class="legal-tab" data-tab="returns" data-i18n="legal_returns_link">14-Day Return Policy</button>
-        <button class="legal-tab" data-tab="privacy" data-i18n="legal_privacy_link">Privacy & GDPR</button>
-      </div>
-
-      <div class="legal-content-area">
-        <div id="tab-terms" class="legal-pane active">
-          <h4 data-i18n="terms_h">1. General & Company Information</h4>
-          <p data-i18n="terms_p1">Faith Band UF is a student enterprise within Ung Företagsamhet (UF) in Sweden. Prices are shown in SEK (kr). UF companies operate as practice enterprises without VAT (moms).</p>
-          <h4 data-i18n="terms_h2">2. Order Requests, Payment & Delivery</h4>
-          <p data-i18n="terms_p2">Submitting the checkout form sends an order request to Faith Band UF; an order is confirmed once we reply with payment and delivery confirmation. Please be 18 or older, or have a parent/guardian's permission, to place an order.</p>
-        </div>
-
-        <div id="tab-returns" class="legal-pane">
-          <h4 data-i18n="returns_h">14-Day Right of Withdrawal (Ångerrätt)</h4>
-          <p data-i18n="returns_p1">Under the Swedish Distance Contracts Act (Distansavtalslagen), consumers generally have 14 days from receiving goods bought at a distance to cancel without giving a reason, subject to statutory exceptions.</p>
-          <p data-i18n="returns_p2">To cancel or ask about a return, email Faithbanduf@outlook.com with your order details. Returned items should be unused and in original condition; statutory rules apply for return shipping and defective items.</p>
-        </div>
-
-        <div id="tab-privacy" class="legal-pane">
-          <h4 data-i18n="privacy_h">Privacy Policy & GDPR</h4>
-          <p data-i18n="privacy_p1">Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your full name, email, street address, postal code &amp; city, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.</p>
-          <p data-i18n="privacy_p2">We do not sell personal data to third parties for marketing. Browser localStorage is also used to remember your selected language and cookie notice choice. Contact Faithbanduf@outlook.com if you have questions about your data.</p>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <div id="cartModal" class="modal-overlay">
-    <div class="modal-box cart-modal-box">
-      <button id="closeCartModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
+<div id="collectionModal" class="modal-overlay">
+    <div class="modal-box collection-modal-box">
+      <button id="closeCollectionModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
 
       <div class="modal-header center-text">
-        <span class="eyebrow gold-text" data-i18n="cart_eyebrow">YOUR BAG</span>
-        <h3 data-i18n="cart_title">Shopping Cart</h3>
+        <span class="eyebrow gold-text" data-i18n="col_eyebrow">OUR COLLECTION</span>
+        <h3 data-i18n="modal_col_title">Bracelets</h3>
       </div>
 
-      <div id="cartItemsContainer" class="cart-items-list">
-        <p class="modal-instruction center-text" data-i18n="cart_empty">
-          Your cart is currently empty.
-        </p>
-      </div>
+      <p class="modal-instruction center-text" data-i18n="modal_col_sub">Explore our collection styles below:</p>
 
-      <div id="cartCheckoutForm" class="cart-checkout-form hidden">
-        <div class="checkout-step-block">
-          <p class="checkout-step-title" data-i18n="checkout_step1">1. Delivery &amp; Contact Details</p>
-
-          <label class="checkout-field">
-            <span data-i18n="checkout_name_label">Full Name</span>
-            <input type="text" id="checkoutName" placeholder="First and last name" autocomplete="name" />
-          </label>
-
-          <label class="checkout-field">
-            <span data-i18n="checkout_email_label">Email</span>
-            <input type="email" id="checkoutEmail" placeholder="you@example.com" autocomplete="email" />
-          </label>
-
-          <label class="checkout-field">
-            <span data-i18n="checkout_address_label">Street Address</span>
-            <input type="text" id="checkoutAddress" placeholder="Street and house number" autocomplete="street-address" />
-          </label>
-
-          <label class="checkout-field">
-            <span data-i18n="checkout_postal_label">Postal Code &amp; City</span>
-            <input type="text" id="checkoutPostal" placeholder="123 45 City" autocomplete="postal-code" />
-          </label>
-
-          <label class="checkout-field">
-            <span data-i18n="checkout_phone_label">Phone Number</span>
-            <input type="tel" id="checkoutPhone" placeholder="+46 70 123 45 67" autocomplete="tel" />
-          </label>
-
-          <button type="button" id="unlockPaymentBtn" class="btn-secondary-outline" data-i18n="checkout_continue_btn">
-            Continue to Payment Option
-          </button>
-          <p id="checkoutValidationMsg" class="checkout-error-msg"></p>
-        </div>
-
-        <div id="checkoutPaymentStep" class="checkout-step-block hidden">
-          <p class="checkout-step-title" data-i18n="checkout_step2">2. Preferred Payment Method</p>
-
-          <div class="payment-options">
-            <label class="payment-option">
-              <input type="radio" name="paymentMethod" value="Swish (123-717 69 02)" checked />
-              <span data-i18n="pay_swish">Swish &bull; 123-717 69 02 (QR shown after submitting)</span>
-            </label>
-            <label class="payment-option">
-              <input type="radio" name="paymentMethod" value="In-Person / Event" />
-              <span data-i18n="pay_in_person">In-Person / Event Payment</span>
-            </label>
+      <div class="rosary-boxes-grid">
+        <div class="rosary-box">
+          <div class="box-cross-icon">
+            <!-- Replace src with your Faith Cross Band image -->
+            <img src="img/faith-cross-band.jpg" alt="Faith Cross Band" class="bracelet-card-img" />
           </div>
+          <h4 class="bracelet-card-title" data-i18n="bracelet_1_name">Faith Cross Band</h4>
+          <p class="bracelet-card-price">139 kr</p>
+          <button
+            class="btn-primary add-to-cart-btn"
+            data-id="faith-cross-band"
+            data-name-key="bracelet_1_name"
+            data-price="139"
+            data-i18n="add_to_cart"
+          >
+            Add to Cart
+          </button>
         </div>
-      </div>
 
-      <div class="cart-footer-actions">
-        <div class="cart-total-row">
-          <span data-i18n="cart_shipping_label">Shipping:</span>
-          <strong id="cartShippingPrice">0 kr</strong>
-        </div>
-        <div class="cart-total-row">
-          <span data-i18n="cart_total_label">Total:</span>
-          <strong id="cartTotalPrice">0 kr</strong>
-        </div>
-        <button id="sendOrderBtn" class="btn-primary btn-wide hidden" data-i18n="send_order_btn">
-          Send Order Request &nbsp;&rarr;
-        </button>
-        <p id="cartSubmitErrorMsg" class="checkout-error-msg"></p>
-        <button id="cartBrowseBtn" class="btn-primary btn-wide" data-i18n="cart_browse_btn">
-          View Collection
-        </button>
-      </div>
-    </div>
-  </div>
-
-  <div id="mistakeModal" class="modal-overlay">
-    <div class="modal-box mistake-modal-box">
-      <button id="closeMistakeModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
-
-      <div class="modal-header center-text">
-        <span class="eyebrow gold-text" data-i18n="mistake_eyebrow">SUBMITTED</span>
-        <h3 data-i18n="mistake_title">Request Sent</h3>
-      </div>
-
-      <div class="modal-body center-text">
-        <p class="modal-instruction mistake-sub" data-i18n="swish_pay_hint">
-          Pay via Swish using QR code or number 123-717 69 02 (after submitting your order request):
-        </p>
-
-        <div class="swish-qr-box">
-          <img src="../img/bild (1).png" alt="Betala med Swish QR-kod 123-717 69 02" class="swish-qr-img" />
-          <div class="swish-number-row">
-            <span class="mistake-email-label" data-i18n="swish_number_label">Swish Number:</span>
-            <strong class="swish-number-value">123-717 69 02</strong>
+        <div class="rosary-box">
+          <div class="box-cross-icon">
+            <!-- Replace src with your Hope & Grace Band image -->
+            <img src="img/hope-grace-band.jpg" alt="Hope & Grace Band" class="bracelet-card-img" />
           </div>
-        </div>
-
-        <p class="modal-instruction mistake-sub" data-i18n="mistake_desc">
-          Made a mistake in your details? Contact us right away at:
-        </p>
-
-        <div class="mistake-email-card">
-          <span class="mistake-email-label" data-i18n="contact_email_label">Email:</span>
-          <strong class="mistake-email-address">Faithbanduf@outlook.com</strong>
-        </div>
-
-        <div class="mistake-actions">
-          <button type="button" id="copySwishNumberBtn" class="btn-secondary-outline" data-i18n="copy_swish_btn">
-            Copy Swish Nr
+          <h4 class="bracelet-card-title" data-i18n="bracelet_2_name">Hope &amp; Grace Band</h4>
+          <p class="bracelet-card-price">139 kr</p>
+          <button
+            class="btn-primary add-to-cart-btn"
+            data-id="hope-grace-band"
+            data-name-key="bracelet_2_name"
+            data-price="139"
+            data-i18n="add_to_cart"
+          >
+            Add to Cart
           </button>
-          <button type="button" id="copyMistakeEmailBtn" class="btn-secondary-outline" data-i18n="mistake_copy_btn">
-            Copy Email
-          </button>
-          <a href="mailto:Faithbanduf@outlook.com?subject=Faith%20Band%20UF%20-%20Order%20Correction" class="btn-primary" data-i18n="mistake_contact_btn">
-            Email Us &nbsp;&rarr;
-          </a>
         </div>
 
-        <p id="mistakeCopyStatus" class="mistake-copy-status"></p>
+        <div class="rosary-box">
+          <div class="box-cross-icon">
+            <!-- Replace src with your Basic Bracelet image -->
+            <img src="img/basic-bracelet.jpg" alt="Basic Bracelet" class="bracelet-card-img" />
+          </div>
+          <span class="coming-soon-text" data-i18n="basic_bracelet">Basic Bracelet</span>
+        </div>
       </div>
     </div>
   </div>
-
-  <div id="cookieBanner" class="cookie-banner">
-    <p data-i18n="cookie_text">
-      We use essential browser storage (localStorage) to remember your language preference, checkout fields, and notice choice.
-    </p>
-    <div class="cookie-actions">
-      <button id="openPrivacyFromCookie" class="cookie-link" data-i18n="legal_privacy_link">Privacy & GDPR</button>
-      <button id="acceptCookiesBtn" class="btn-primary cookie-btn" data-i18n="cookie_accept">Accept</button>
-    </div>
-  </div>
-
-  <script src="../script.js"></script>
-</body>
-</html>
