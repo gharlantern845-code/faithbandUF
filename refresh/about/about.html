@@ -11,7 +11,6 @@
 </head>
 <body>
 
-  <!-- Navigation Bar -->
   <header class="navbar">
     <div class="nav-container">
       <a href="../index.html" class="brand">
@@ -30,7 +29,6 @@
         <a href="../index.html#contact" data-i18n="nav_contact">Contact</a>
       </nav>
 
-      <!-- Right Controls: Language Switcher + Cart + Mobile Menu Button -->
       <div class="nav-right">
         <div class="lang-switcher" aria-label="Language Selector">
           <button class="lang-btn active" data-lang="en">EN</button>
@@ -67,7 +65,6 @@
     </nav>
   </header>
 
-  <!-- About Us Hero Banner -->
   <section class="subpage-hero">
     <div class="subpage-hero-container">
       <p class="eyebrow center" data-i18n="about_eyebrow">WHO WE ARE</p>
@@ -78,7 +75,6 @@
     </div>
   </section>
 
-  <!-- Detailed Mission Section -->
   <section class="about-mission-section">
     <div class="about-mission-grid">
       <div class="mission-card">
@@ -99,7 +95,6 @@
     </div>
   </section>
 
-  <!-- Where We Will Be / Upcoming Locations Section -->
   <section class="locations-section">
     <div class="locations-container">
       <p class="eyebrow center gold-text" data-i18n="loc_eyebrow">MEET US IN PERSON</p>
@@ -154,7 +149,6 @@
     </div>
   </section>
 
-  <!-- Footer -->
   <footer class="footer-section" style="padding-top: 60px;">
     <div class="footer-bottom" style="margin-top: 0;">
       <div class="footer-brand-group">
@@ -193,9 +187,6 @@
     </div>
   </footer>
 
-  <!-- =========================================
-       LEGAL POLICIES POP-UP MODAL (TERMS, RETURNS, GDPR)
-       ========================================= -->
   <div id="legalModal" class="modal-overlay">
     <div class="modal-box legal-modal-box">
       <button id="closeLegalModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -227,16 +218,13 @@
 
         <div id="tab-privacy" class="legal-pane">
           <h4 data-i18n="privacy_h">Privacy Policy & GDPR</h4>
-          <p data-i18n="privacy_p1">Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your email, address, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.</p>
+          <p data-i18n="privacy_p1">Faith Band UF processes personal data in accordance with the EU General Data Protection Regulation (GDPR). Your full name, email, street address, postal code &amp; city, and phone number are saved locally in your browser (localStorage) for convenience and sent via Formspree to Faithbanduf@outlook.com solely to handle your order or inquiry.</p>
           <p data-i18n="privacy_p2">We do not sell personal data to third parties for marketing. Browser localStorage is also used to remember your selected language and cookie notice choice. Contact Faithbanduf@outlook.com if you have questions about your data.</p>
         </div>
       </div>
     </div>
   </div>
 
-  <!-- =========================================
-       SHOPPING CART POP-UP MODAL (WITH FORMSPREE + SWISH INFO)
-       ========================================= -->
   <div id="cartModal" class="modal-overlay">
     <div class="modal-box cart-modal-box">
       <button id="closeCartModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -257,13 +245,23 @@
           <p class="checkout-step-title" data-i18n="checkout_step1">1. Delivery &amp; Contact Details</p>
 
           <label class="checkout-field">
+            <span data-i18n="checkout_name_label">Full Name</span>
+            <input type="text" id="checkoutName" placeholder="First and last name" autocomplete="name" />
+          </label>
+
+          <label class="checkout-field">
             <span data-i18n="checkout_email_label">Email</span>
             <input type="email" id="checkoutEmail" placeholder="you@example.com" autocomplete="email" />
           </label>
 
           <label class="checkout-field">
-            <span data-i18n="checkout_address_label">Address</span>
-            <input type="text" id="checkoutAddress" placeholder="Street, postal code, city" autocomplete="street-address" />
+            <span data-i18n="checkout_address_label">Street Address</span>
+            <input type="text" id="checkoutAddress" placeholder="Street and house number" autocomplete="street-address" />
+          </label>
+
+          <label class="checkout-field">
+            <span data-i18n="checkout_postal_label">Postal Code &amp; City</span>
+            <input type="text" id="checkoutPostal" placeholder="123 45 City" autocomplete="postal-code" />
           </label>
 
           <label class="checkout-field">
@@ -313,9 +311,6 @@
     </div>
   </div>
 
-  <!-- =========================================
-       SUBMITTED / SWISH QR / MADE A MISTAKE MODAL
-       ========================================= -->
   <div id="mistakeModal" class="modal-overlay">
     <div class="modal-box mistake-modal-box">
       <button id="closeMistakeModal" class="modal-close-btn" aria-label="Close modal">&times;</button>
@@ -364,9 +359,6 @@
     </div>
   </div>
 
-  <!-- =========================================
-       COOKIE / STORAGE CONSENT BANNER
-       ========================================= -->
   <div id="cookieBanner" class="cookie-banner">
     <p data-i18n="cookie_text">
       We use essential browser storage (localStorage) to remember your language preference, checkout fields, and notice choice.
